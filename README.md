@@ -12,7 +12,7 @@
 
 ## 👨‍💻 Sobre Mim
 
-Profissional em formação na área de desenvolvimento de software, com foco em **Engenharia de Software e Arquitetura de Soluções Baseadas em IA.**.
+Profissional em formação na área de desenvolvimento de software, com foco em **Engenharia de Software e Arquitetura de Soluções Baseadas em IA**.
 
 Tenho direcionado minha evolução para o desenvolvimento de aplicações completas, combinando lógica de negócio, organização de sistemas e uso estratégico de IA no desenho de soluções.
 
@@ -33,6 +33,16 @@ Atualmente curso **Análise e Desenvolvimento de Sistemas** e **Engenharia de So
 
 ---
 
+
+## 🧩 Projetos
+
+| Projeto | O que é | Feito com |
+|---|---|---|
+| [Mapa de Cria](https://mapadecria.com.br) | Mapa interativo de Leonida em português, com busca, filtros, progresso salvo e uso offline | JavaScript, MapLibre GL, Firebase |
+| [Rota de Cria](https://rota.mapadecria.com.br) e [Skills](https://skills.aarleyzin.dev) | Lojas de produto digital com Pix, entrega por e-mail e liberação automática | Cloudflare Workers, Mercado Pago |
+| [Portfólio](https://aarleyzin.dev) | Meu site, com os projetos explicados | Next.js, TypeScript |
+| [coda-aí](https://Aarleyzin.github.io/coda-ai/) | App web gamificado para aprender programação | React, Vite, Zustand |
+| ContaAí *(em desenvolvimento)* | Controle de gastos que entende frases como "gastei 42,90 no mercado" | React Native, Expo, TypeScript |
 
 ## 🛠️ Tecnologias & Ferramentas
 
@@ -117,6 +127,16 @@ I am currently pursuing degrees in **Systems Analysis and Development** and **So
 - Passion for technology, architecture, and problem-solving
 - Focused on building solutions that deliver real value
 
+## 🧩 Projects
+
+| Project | What it is | Built with |
+|---|---|---|
+| [Mapa de Cria](https://mapadecria.com.br) | Interactive map of Leonida in Portuguese, with search, filters, saved progress and offline use | JavaScript, MapLibre GL, Firebase |
+| [Rota de Cria](https://rota.mapadecria.com.br) and [Skills](https://skills.aarleyzin.dev) | Digital product stores with Pix checkout, email delivery and automatic unlocking | Cloudflare Workers, Mercado Pago |
+| [Portfolio](https://aarleyzin.dev) | My website, with each project explained | Next.js, TypeScript |
+| [coda-aí](https://Aarleyzin.github.io/coda-ai/) | Gamified web app for learning to code | React, Vite, Zustand |
+| ContaAí *(in development)* | Expense tracker that understands sentences such as "spent 42.90 on groceries" | React Native, Expo, TypeScript |
+
 ## Tech Stack
 
 <table>
@@ -199,6 +219,7 @@ I am currently pursuing degrees in **Systems Analysis and Development** and **So
 
 ## 📫 Onde me encontrar
 
+[![Portfólio](https://img.shields.io/badge/aarleyzin.dev-111827?style=for-the-badge&logo=googlechrome&logoColor=white)](https://aarleyzin.dev)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/aarleyzin)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/aarleyzin)
 [![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/aarleyzin)
