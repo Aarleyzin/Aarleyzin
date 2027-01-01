@@ -84,7 +84,7 @@ Atualmente curso **Análise e Desenvolvimento de Sistemas** e **Engenharia de So
       <img alt="MySQL" title="MySQL" width="28" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" />
       <img alt="MongoDB" title="MongoDB" width="28" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" />
       <img alt="Firebase" title="Firebase" width="28" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" />
-      <img alt="AWS" title="AWS" width="28" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" />
+      <img alt="AWS" title="AWS" width="28" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-plain.svg" />
     </td>
   </tr>
   <tr>
@@ -177,7 +177,7 @@ I am currently pursuing degrees in **Systems Analysis and Development** and **So
       <img alt="MySQL" title="MySQL" width="28" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" />
       <img alt="MongoDB" title="MongoDB" width="28" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" />
       <img alt="Firebase" title="Firebase" width="28" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" />
-      <img alt="AWS" title="AWS" width="28" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" />
+      <img alt="AWS" title="AWS" width="28" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-plain.svg" />
     </td>
   </tr>
   <tr>
